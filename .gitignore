@@ -1,0 +1,28 @@
+# Ignore Eclipse/IDEA/NetBeans project settings
+.metadata/
+*.iml
+.idea/
+*.classpath
+*.project
+*.settings/
+
+# Ignore build directories
+bin/
+target/
+out/
+
+# Ignore logs and temporary files
+*.log
+*.tmp
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore dependency jars (if you have Maven/Gradle, no need to track them)
+*.jar
+
+# Ignore environment configs
+*.env
+
+
